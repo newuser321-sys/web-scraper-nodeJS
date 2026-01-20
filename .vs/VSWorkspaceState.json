@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\backend",
+    "\\frontend\\src\\app",
+    "\\frontend\\src\\app\\about",
+    "\\frontend\\src\\app\\product",
+    "\\frontend\\src\\app\\product\\[id]",
+    "\\frontend\\src\\app\\readme",
+    "\\lastone"
+  ],
+  "SelectedNode": "\\backend\\tsconfig.json",
+  "PreviewInSolutionExplorer": false
+}

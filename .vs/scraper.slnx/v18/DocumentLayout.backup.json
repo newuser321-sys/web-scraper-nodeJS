@@ -1,0 +1,246 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tester\\Desktop\\scraper\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\app\\about\\page.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\src\\app\\about\\page.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\app\\page.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\src\\app\\page.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\crawlers\\category.crawler.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\src\\scraping\\crawlers\\category.crawler.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\scraping.controller.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\src\\scraping\\scraping.controller.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\scraping.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\src\\scraping\\scraping.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\scraping.module.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\src\\scraping\\scraping.module.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\app.module.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\src\\app.module.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\entities\\category-products.entity.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\src\\scraping\\entities\\category-products.entity.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\entities\\category-snapshot.entity.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\src\\scraping\\entities\\category-snapshot.entity.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\app\\[category]\\page.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\src\\app\\[category]\\page.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\components\\ProductCard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\src\\components\\ProductCard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tester\\Desktop\\scraper\\frontend\\tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\tsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\app\\layout.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\src\\app\\layout.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\components\\Navbar.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frontend\\src\\components\\Navbar.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "app.module.ts",
+              "DocumentMoniker": "C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\app.module.ts",
+              "RelativeDocumentMoniker": "backend\\src\\app.module.ts",
+              "ToolTip": "C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\app.module.ts",
+              "RelativeToolTip": "backend\\src\\app.module.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-01-12T15:46:10.915Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "scraping.module.ts",
+              "DocumentMoniker": "C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\scraping.module.ts",
+              "RelativeDocumentMoniker": "backend\\src\\scraping\\scraping.module.ts",
+              "ToolTip": "C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\scraping.module.ts",
+              "RelativeToolTip": "backend\\src\\scraping\\scraping.module.ts",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-01-12T08:37:37.466Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "scraping.service.ts",
+              "DocumentMoniker": "C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\scraping.service.ts",
+              "RelativeDocumentMoniker": "backend\\src\\scraping\\scraping.service.ts",
+              "ToolTip": "C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\scraping.service.ts",
+              "RelativeToolTip": "backend\\src\\scraping\\scraping.service.ts",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-01-11T13:38:43.199Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "scraping.controller.ts",
+              "DocumentMoniker": "C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\scraping.controller.ts",
+              "RelativeDocumentMoniker": "backend\\src\\scraping\\scraping.controller.ts",
+              "ToolTip": "C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\scraping.controller.ts",
+              "RelativeToolTip": "backend\\src\\scraping\\scraping.controller.ts",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-01-11T09:37:29.604Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "category.crawler.ts",
+              "DocumentMoniker": "C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\crawlers\\category.crawler.ts",
+              "RelativeDocumentMoniker": "backend\\src\\scraping\\crawlers\\category.crawler.ts",
+              "ToolTip": "C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\crawlers\\category.crawler.ts",
+              "RelativeToolTip": "backend\\src\\scraping\\crawlers\\category.crawler.ts",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-01-13T01:08:15.495Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "page.tsx",
+              "DocumentMoniker": "C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\app\\[category]\\page.tsx",
+              "RelativeDocumentMoniker": "frontend\\src\\app\\[category]\\page.tsx",
+              "ToolTip": "C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\app\\[category]\\page.tsx",
+              "RelativeToolTip": "frontend\\src\\app\\[category]\\page.tsx",
+              "ViewState": "AgIAACsAAAAAAAAAAADwvzYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-01-13T01:21:36.064Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "page.tsx",
+              "DocumentMoniker": "C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\app\\about\\page.tsx",
+              "RelativeDocumentMoniker": "frontend\\src\\app\\about\\page.tsx",
+              "ToolTip": "C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\app\\about\\page.tsx",
+              "RelativeToolTip": "frontend\\src\\app\\about\\page.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-01-19T07:51:08.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "category-products.entity.ts",
+              "DocumentMoniker": "C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\entities\\category-products.entity.ts",
+              "RelativeDocumentMoniker": "backend\\src\\scraping\\entities\\category-products.entity.ts",
+              "ToolTip": "C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\entities\\category-products.entity.ts",
+              "RelativeToolTip": "backend\\src\\scraping\\entities\\category-products.entity.ts",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-01-13T05:19:02.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "tsconfig.json",
+              "DocumentMoniker": "C:\\Users\\Tester\\Desktop\\scraper\\frontend\\tsconfig.json",
+              "RelativeDocumentMoniker": "frontend\\tsconfig.json",
+              "ToolTip": "C:\\Users\\Tester\\Desktop\\scraper\\frontend\\tsconfig.json",
+              "RelativeToolTip": "frontend\\tsconfig.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-13T04:16:58.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "layout.tsx",
+              "DocumentMoniker": "C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\app\\layout.tsx",
+              "RelativeDocumentMoniker": "frontend\\src\\app\\layout.tsx",
+              "ToolTip": "C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\app\\layout.tsx",
+              "RelativeToolTip": "frontend\\src\\app\\layout.tsx",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-01-13T04:13:02.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductCard.tsx",
+              "DocumentMoniker": "C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\components\\ProductCard.tsx",
+              "RelativeDocumentMoniker": "frontend\\src\\components\\ProductCard.tsx",
+              "ToolTip": "C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\components\\ProductCard.tsx",
+              "RelativeToolTip": "frontend\\src\\components\\ProductCard.tsx",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-01-13T03:27:38.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Navbar.tsx",
+              "DocumentMoniker": "C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\components\\Navbar.tsx",
+              "RelativeDocumentMoniker": "frontend\\src\\components\\Navbar.tsx",
+              "ToolTip": "C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\components\\Navbar.tsx",
+              "RelativeToolTip": "frontend\\src\\components\\Navbar.tsx",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-01-13T03:19:24.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "page.tsx",
+              "DocumentMoniker": "C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\app\\page.tsx",
+              "RelativeDocumentMoniker": "frontend\\src\\app\\page.tsx",
+              "ToolTip": "C:\\Users\\Tester\\Desktop\\scraper\\frontend\\src\\app\\page.tsx",
+              "RelativeToolTip": "frontend\\src\\app\\page.tsx",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAADkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-01-13T03:17:57.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "category-snapshot.entity.ts",
+              "DocumentMoniker": "C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\entities\\category-snapshot.entity.ts",
+              "RelativeDocumentMoniker": "backend\\src\\scraping\\entities\\category-snapshot.entity.ts",
+              "ToolTip": "C:\\Users\\Tester\\Desktop\\scraper\\backend\\src\\scraping\\entities\\category-snapshot.entity.ts",
+              "RelativeToolTip": "backend\\src\\scraping\\entities\\category-snapshot.entity.ts",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-01-13T01:12:16.233Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
